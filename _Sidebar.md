@@ -8,4 +8,4 @@
 - [[Contributing]]
 - [[FAQ]]
 
-[Repository](https://github.com/FenXtD/gamut) · [Website](https://fahthiz.github.io/gamut/)
+[Repository](https://github.com/FenXtD/gamut) · [Website](https://fenxtd.github.io/gamut/)
