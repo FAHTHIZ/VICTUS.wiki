@@ -31,10 +31,10 @@ return Spinner
 
 ## Reference
 
-- [Luau script reference](https://github.com/FAHTHIZ/gamut/blob/main/docs/SCRIPT_REFERENCE.md): every function, with arguments. A lint
+- [Luau script reference](https://github.com/FenXtD/gamut/blob/main/docs/SCRIPT_REFERENCE.md): every function, with arguments. A lint
   check keeps it in sync with the engine.
-- [Script API versioning](https://github.com/FAHTHIZ/gamut/blob/main/docs/SCRIPT_API.md): why your scripts keep working after an update.
-- [VS Code debugger](https://github.com/FAHTHIZ/gamut/blob/main/tools/vscode-gamut/README.md): breakpoints, call stacks and locals.
-- [Native plugins](https://github.com/FAHTHIZ/gamut/blob/main/docs/PLUGINS.md): when Luau is not fast enough or you need a C library.
-- [Gameplay AI](https://github.com/FAHTHIZ/gamut/blob/main/docs/AI.md), [Animation](https://github.com/FAHTHIZ/gamut/blob/main/docs/ANIMATION.md), [Dialogue](https://github.com/FAHTHIZ/gamut/blob/main/docs/DIALOGUE.md)
-  and [Sequencer](https://github.com/FAHTHIZ/gamut/blob/main/docs/SEQUENCER.md) cover the systems scripts most often drive.
+- [Script API versioning](https://github.com/FenXtD/gamut/blob/main/docs/SCRIPT_API.md): why your scripts keep working after an update.
+- [VS Code debugger](https://github.com/FenXtD/gamut/blob/main/tools/vscode-gamut/README.md): breakpoints, call stacks and locals.
+- [Native plugins](https://github.com/FenXtD/gamut/blob/main/docs/PLUGINS.md): when Luau is not fast enough or you need a C library.
+- [Gameplay AI](https://github.com/FenXtD/gamut/blob/main/docs/AI.md), [Animation](https://github.com/FenXtD/gamut/blob/main/docs/ANIMATION.md), [Dialogue](https://github.com/FenXtD/gamut/blob/main/docs/DIALOGUE.md)
+  and [Sequencer](https://github.com/FenXtD/gamut/blob/main/docs/SEQUENCER.md) cover the systems scripts most often drive.

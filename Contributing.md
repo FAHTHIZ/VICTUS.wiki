@@ -1,7 +1,7 @@
 # Contributing
 
 Bug reports, ideas and pull requests are all welcome, including "this paragraph confused me". The
-full guide is [CONTRIBUTING.md](https://github.com/FAHTHIZ/gamut/blob/main/CONTRIBUTING.md). The short version:
+full guide is [CONTRIBUTING.md](https://github.com/FenXtD/gamut/blob/main/CONTRIBUTING.md). The short version:
 
 1. Fork the repository and keep each change to one topic. Please don't push extra branches to
    the main repository; `main` is the only long-lived branch.
@@ -14,10 +14,10 @@ full guide is [CONTRIBUTING.md](https://github.com/FAHTHIZ/gamut/blob/main/CONTR
 
 ## Other ways to help
 
-- Run [the hardware validation script](https://github.com/FAHTHIZ/gamut/blob/main/docs/HARDWARE_VALIDATION.md) on a real GPU or phone. This
+- Run [the hardware validation script](https://github.com/FenXtD/gamut/blob/main/docs/HARDWARE_VALIDATION.md) on a real GPU or phone. This
   is the single most useful thing anyone can do for the project right now.
 - Try a template and tell us where you got stuck, in
-  [Discussions](https://github.com/FAHTHIZ/gamut/discussions).
-- Report security problems privately, as described in [SECURITY.md](https://github.com/FAHTHIZ/gamut/blob/main/SECURITY.md).
+  [Discussions](https://github.com/FenXtD/gamut/discussions).
+- Report security problems privately, as described in [SECURITY.md](https://github.com/FenXtD/gamut/blob/main/SECURITY.md).
 
-Everyone is expected to follow the [Code of Conduct](https://github.com/FAHTHIZ/gamut/blob/main/CODE_OF_CONDUCT.md).
+Everyone is expected to follow the [Code of Conduct](https://github.com/FenXtD/gamut/blob/main/CODE_OF_CONDUCT.md).

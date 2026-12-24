@@ -2,13 +2,13 @@
 
 Gamut is an open-source C++20 game engine and editor for 2D, 3D and hybrid 2.5D games. This wiki is
 the short, friendly tour. The full documentation lives in the repository under
-[`docs/`](https://github.com/FAHTHIZ/gamut/blob/main/docs/README.md), and when the two disagree, the repository wins.
+[`docs/`](https://github.com/FenXtD/gamut/blob/main/docs/README.md), and when the two disagree, the repository wins.
 
 > Author's note: I keep the wiki small on purpose. Every page here points at a real doc in the repo,
 > because two copies of the same instructions always drift apart, usually at 2 a.m. before a demo.
 > Fahim
 
-![Gamut Studio with a 3D level open](https://raw.githubusercontent.com/FAHTHIZ/gamut/main/docs/images/studio-build-3d.jpg)
+![Gamut Studio with a 3D level open](https://raw.githubusercontent.com/FenXtD/gamut/main/docs/images/studio-build-3d.jpg)
 
 ## Start here
 
@@ -23,5 +23,5 @@ the short, friendly tour. The full documentation lives in the repository under
 
 Gamut has a long feature list and very little mileage. There are no prebuilt downloads yet, nothing
 has run on a physical phone or a consumer GPU, and no game has shipped on it. The
-[Known limitations](https://github.com/FAHTHIZ/gamut/blob/main/docs/KNOWN_LIMITATIONS.md) page is the honest answer to "is this ready?".
+[Known limitations](https://github.com/FenXtD/gamut/blob/main/docs/KNOWN_LIMITATIONS.md) page is the honest answer to "is this ready?".
 If that does not scare you off, welcome. You are exactly who this project needs.
