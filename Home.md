@@ -12,6 +12,7 @@ the short, friendly tour. The full documentation lives in the repository under
 
 ## Start here
 
+- [[The Journey]]: eleven chapters from install to shipping a big game. Start here.
 - [[Getting Started]]: build the engine and make your first project.
 - [[Studio Tour]]: what each workspace in the editor is for.
 - [[Scripting]]: Behaviours, visual graphs, Luau and C++ plugins.

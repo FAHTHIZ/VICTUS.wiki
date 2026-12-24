@@ -1,6 +1,7 @@
 **Gamut**
 
 - [[Home]]
+- [[The Journey]]
 - [[Getting Started]]
 - [[Studio Tour]]
 - [[Scripting]]
